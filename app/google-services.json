@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "919281267818",
+    "project_id": "carrental-a9bd0",
+    "storage_bucket": "carrental-a9bd0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:919281267818:android:86a7bf49bb0b3390e04613",
+        "android_client_info": {
+          "package_name": "com.csmayur.carrental"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpFzwmkBdiVimq68aHWt9wTD_qxCcYBnk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
